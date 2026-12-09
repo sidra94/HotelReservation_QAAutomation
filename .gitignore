@@ -1,0 +1,19 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/playwright/.env
+/playwright/.projectnotes.md
+
+# Saved login sessions
+tests/auth/*.json
+
+# Playwright MCP browser logs
+.playwright-mcp/
+
+# LinkedIn post images (not part of the project)
+LinkedIn-Images/
